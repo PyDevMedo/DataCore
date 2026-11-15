@@ -10,10 +10,10 @@
 
 يمكنك تحميل ملف التثبيت المباشر الجاهز للعمل على نظام ويندوز من الرابط التالي:
 
-🔗 **[تحميل برنامج DataCore Setup لويندوز (GitHub Releases)](https://github.com/PyDevMedo/DataCore/releases/latest)**
+🔗 **[تحميل برنامج DataCore Setup لويندوز (ZIP) من هنا](https://github.com/PyDevMedo/DataCore/releases/latest)**
 
 > [!TIP]
-> بعد تحميل ملف `DataCore_Setup.exe`، قم بتشغيله على جهاز المسؤول وأجهزة الطلاب (يتطلب صلاحيات مسؤول Administrator لفتح منافذ جدار الحماية وضبط حماية الكيوسك).
+> بعد تحميل وفك ضغط ملف `DataCore_Setup.zip`، قم بتشغيل `DataCore_Setup.exe` كمسؤول (Run as Administrator) على جهاز المعلم وأجهزة الطلاب لضبط الإعدادات وفتح منافذ الشبكة تلقائياً.
 
 ---
 
